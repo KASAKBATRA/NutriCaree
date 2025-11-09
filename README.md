@@ -1,4 +1,4 @@
-# NutriCare++
+# NutriCaree
 
 Healthy eating, happier you. 🌿
 
